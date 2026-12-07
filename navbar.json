@@ -37,7 +37,16 @@
         {
             "label": "OBJ Loader",
             "link": "https://cs512.njasi.com/projects/sp1/"
+        },
+        {
+            "label": "danceDanceDANCE",
+            "link": "https://cs512.njasi.com/projects/final/"
         }
     ],
-    "misc": []
+    "misc": [
+        {
+            "label": "danceDanceDANCE",
+            "link": "https://cs512.njasi.com/projects/final/"
+        }
+    ]
 }

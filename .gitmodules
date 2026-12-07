@@ -35,3 +35,7 @@
 	path = homework/hw7
 	url = https://github.com/njasi/UNM-CS512-HW7.git
 	branch = gh-pages
+[submodule "projects/final"]
+	path = projects/final
+	url = https://github.com/njasi/UNM-CS512-FINAL.git
+	branch = gh-pages
